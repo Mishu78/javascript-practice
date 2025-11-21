@@ -1,0 +1,13 @@
+var weight=36;
+console.log(weight);
+console.log(typeof(weight));
+console.log(typeof weight);
+var passed = true;
+console.log(passed);
+var herName='mithila';
+console.log(herName);
+console.log (typeof (herName));
+var description=parseInt('22');
+var description=parseFloat('22.89');
+console.log(description);
+console.log(description.toFixed(1));
